@@ -115,5 +115,12 @@
     "image": "img/member/zayn-lx-feng.jpg",
     "alt": "Zayn L.X. Feng",
     "position": "center 35%"
+  },
+  {
+    "role": "Research assistant",
+    "name": "Augusto Y.J. Xu",
+    "focus": "Trusted robot services for humanity",
+    "image": "img/member/augusto-yj-xu.jpg",
+    "alt": "Augusto Y.J. Xu"
   }
 ]
