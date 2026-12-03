@@ -130,5 +130,13 @@
     "image": "img/member/tapos-ny-su.jpg",
     "alt": "Tapos N.Y. Su",
     "position": "top"
+  },
+  {
+    "role": "Research assistant",
+    "name": "Valerie Y.A. Liu",
+    "focus": "Human–Computer Interaction & Human Factors",
+    "image": "img/member/valerie-ya-liu.jpg",
+    "alt": "Valerie Y.A. Liu",
+    "position": "top"
   }
 ]
