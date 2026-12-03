@@ -122,5 +122,13 @@
     "focus": "Trusted robot services for humanity",
     "image": "img/member/augusto-yj-xu.jpg",
     "alt": "Augusto Y.J. Xu"
+  },
+  {
+    "role": "Research assistant",
+    "name": "Tapos N.Y. Su",
+    "focus": "Human–Computer Interaction",
+    "image": "img/member/tapos-ny-su.jpg",
+    "alt": "Tapos N.Y. Su",
+    "position": "top"
   }
 ]
