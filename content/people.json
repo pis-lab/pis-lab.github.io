@@ -138,5 +138,13 @@
     "image": "img/member/valerie-ya-liu.jpg",
     "alt": "Valerie Y.A. Liu",
     "position": "top"
+  },
+  {
+    "role": "Research assistant",
+    "name": "Evan J.P. Huang",
+    "focus": "Embodied AI and Robotics",
+    "image": "img/member/evan-jp-huang.jpg",
+    "alt": "Evan J.P. Huang",
+    "position": "center 35%"
   }
 ]
