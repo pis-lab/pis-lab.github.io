@@ -81,8 +81,7 @@ export function recentPublicationsMarkup(publications) {
     if (publication.href && !publication.href.startsWith('https://')) throw new Error('Publication links must use HTTPS.');
     const title = escapeHTML(publication.title);
     const heading = publication.href ? `<a href="${escapeHTML(publication.href)}" target="_blank" rel="noreferrer">${title}</a>` : title;
-    const label = publication.conferenceNumber ? `[C${escapeHTML(String(publication.conferenceNumber))}] ` : '';
-    return `  <li><h4>${label}${heading}</h4><p>${escapeHTML(publication.authors)}</p><p>${escapeHTML(publication.venue)}</p></li>`;
+    return `  <li><h4>${heading}</h4><p>${escapeHTML(publication.authors)}</p><p>${escapeHTML(publication.venue)}</p></li>`;
   }).join('\n') + '\n</ol>';
 }
 
